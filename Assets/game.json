@@ -1,0 +1,6 @@
+{
+    "gameType": "platformer",
+    "jumpPower": 2,
+    "coinCount": 3,
+    "winCondition": "collect_all_coins"
+}
