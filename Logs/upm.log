@@ -1,0 +1,1198 @@
+[2026-11-30T13:32:45.711Z][INFO] Command-line: /Applications/Unity/Hub/Editor/6000.6.11f1/Unity.app/Contents/Helpers/PackageManager/Server/UnityPackageManager server -s 19092 --ipc-path /tmp/Unity-Upm-19092.sock -l 2 --log-file /Users/kimjuhye/LLM_MiniGame/Logs/upm.log
+[2026-11-30T13:32:45.742Z][INFO] IPC server started (IPC path=/tmp/Unity-Upm-19092.sock).
+[2026-11-30T13:32:45.742Z][INFO] Hint: To connect to this UPM instance, launch Unity with the command-line parameter -upmIpcPath Upm-19092.
+[2026-11-30T13:32:47.272Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-30T13:32:47.459Z][INFO] project:list-packages --> 200 (188 ms)
+[2026-11-30T13:32:47.886Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-11-30T13:32:47.890Z][INFO] config:project:get-registries --> 200 (5 ms)
+[2026-11-30T13:32:47.897Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-30T13:32:48.116Z][INFO] project:list-packages --> 200 (219 ms)
+[2026-11-30T13:33:50.548Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-30T13:33:50.594Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-30T13:33:51.139Z][INFO] project:list-packages --> 200 (545 ms)
+[2026-11-30T13:33:51.140Z][INFO] project:list-packages --> 200 (592 ms)
+[2026-11-30T13:33:52.700Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-30T13:33:52.850Z][INFO] project:list-packages --> 200 (150 ms)
+[2026-11-30T13:33:53.047Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-11-30T13:33:53.051Z][INFO] config:project:get-registries --> 200 (4 ms)
+[2026-11-30T13:34:22.678Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-30T13:34:22.851Z][INFO] project:list-packages --> 200 (173 ms)
+[2026-11-30T13:34:22.987Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.ai.assistant"
+}
+[2026-11-30T13:34:23.586Z][INFO] packages:get-packageinfo --> 200 (599 ms)
+[2026-11-30T13:34:28.211Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-30T13:34:28.239Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-30T13:34:28.407Z][INFO] project:list-packages --> 200 (196 ms)
+[2026-11-30T13:34:28.474Z][INFO] project:list-packages --> 200 (235 ms)
+[2026-11-30T13:34:28.847Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-30T13:34:28.959Z][INFO] project:list-packages --> 200 (112 ms)
+[2026-11-30T13:34:29.036Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-11-30T13:34:29.038Z][INFO] config:project:get-registries --> 200 (2 ms)
+[2026-11-30T13:34:32.693Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.ai.assistant"
+}
+[2026-11-30T13:34:32.707Z][INFO] packages:get-packageinfo --> 200 (14 ms)
+[2026-11-30T13:34:34.892Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-30T13:34:34.903Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-30T13:34:35.067Z][INFO] project:list-packages --> 200 (164 ms)
+[2026-11-30T13:34:37.400Z][INFO] project:list-packages --> 200 (2509 ms)
+[2026-11-30T13:55:40.708Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-30T13:55:40.878Z][INFO] project:list-packages --> 200 (171 ms)
+[2026-11-30T13:55:41.330Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-30T13:55:41.503Z][INFO] project:list-packages --> 200 (173 ms)
+[2026-11-30T13:55:41.563Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-11-30T13:55:41.566Z][INFO] config:project:get-registries --> 200 (3 ms)
+[2026-11-30T13:55:44.195Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.ai.assistant"
+}
+[2026-11-30T13:55:45.159Z][INFO] packages:get-packageinfo --> 200 (964 ms)
+[2026-11-30T13:55:46.853Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-30T13:55:47.198Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-30T13:55:49.153Z][INFO] project:list-packages --> 200 (1955 ms)
+[2026-11-30T13:55:49.154Z][INFO] project:list-packages --> 200 (2301 ms)
+[2026-11-30T13:56:47.748Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-30T13:56:47.875Z][INFO] project:list-packages --> 200 (128 ms)
+[2026-11-30T13:56:48.369Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-30T13:56:48.479Z][INFO] project:list-packages --> 200 (110 ms)
+[2026-11-30T13:56:48.558Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-11-30T13:56:48.561Z][INFO] config:project:get-registries --> 200 (2 ms)
+[2026-11-30T13:56:50.702Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.ai.assistant"
+}
+[2026-11-30T13:56:51.471Z][INFO] packages:get-packageinfo --> 200 (770 ms)
+[2026-11-30T13:56:52.218Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-30T13:56:52.542Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-30T13:56:54.426Z][INFO] project:list-packages --> 200 (2208 ms)
+[2026-11-30T13:56:54.427Z][INFO] project:list-packages --> 200 (1885 ms)
+[2026-11-30T14:00:31.638Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-30T14:00:31.783Z][INFO] project:list-packages --> 200 (145 ms)
+[2026-11-30T14:00:32.273Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-30T14:00:32.406Z][INFO] project:list-packages --> 200 (133 ms)
+[2026-11-30T14:00:32.485Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-11-30T14:00:32.488Z][INFO] config:project:get-registries --> 200 (3 ms)
+[2026-11-30T14:00:35.656Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.ai.assistant"
+}
+[2026-11-30T14:00:36.238Z][INFO] packages:get-packageinfo --> 200 (582 ms)
+[2026-11-30T14:01:30.794Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-30T14:01:30.945Z][INFO] project:list-packages --> 200 (152 ms)
+[2026-11-30T14:01:31.455Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-30T14:01:31.556Z][INFO] project:list-packages --> 200 (101 ms)
+[2026-11-30T14:01:31.644Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-11-30T14:01:31.646Z][INFO] config:project:get-registries --> 200 (2 ms)
+[2026-11-30T14:01:33.815Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.ai.assistant"
+}
+[2026-11-30T14:01:34.506Z][INFO] packages:get-packageinfo --> 200 (692 ms)
+[2026-11-30T14:02:20.464Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-30T14:02:20.593Z][INFO] project:list-packages --> 200 (130 ms)
+[2026-11-30T14:02:21.111Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-30T14:02:21.245Z][INFO] project:list-packages --> 200 (134 ms)
+[2026-11-30T14:02:21.310Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-11-30T14:02:21.314Z][INFO] config:project:get-registries --> 200 (4 ms)
+[2026-11-30T14:02:23.426Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.ai.assistant"
+}
+[2026-11-30T14:02:24.005Z][INFO] packages:get-packageinfo --> 200 (579 ms)
+[2026-11-30T14:02:24.689Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-30T14:02:25.111Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-30T14:02:27.368Z][INFO] project:list-packages --> 200 (2679 ms)
+[2026-11-30T14:02:27.369Z][INFO] project:list-packages --> 200 (2259 ms)
+[2026-11-30T15:05:24.367Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-30T15:05:25.260Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-30T15:05:26.914Z][INFO] project:list-packages --> 200 (1654 ms)
+[2026-11-30T15:05:26.915Z][INFO] project:list-packages --> 200 (2549 ms)
+[2026-11-30T17:15:30.138Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-30T17:15:30.730Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-30T17:15:33.394Z][INFO] project:list-packages --> 200 (2664 ms)
+[2026-11-30T17:15:33.395Z][INFO] project:list-packages --> 200 (3257 ms)
+[2026-11-30T19:16:00.341Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-30T19:16:00.908Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-30T19:16:03.424Z][INFO] project:list-packages --> 200 (2516 ms)
+[2026-11-30T19:16:03.425Z][INFO] project:list-packages --> 200 (3084 ms)
+[2026-11-30T21:17:43.378Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-30T21:17:43.962Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-30T21:17:46.070Z][INFO] project:list-packages --> 200 (2692 ms)
+[2026-11-30T21:17:46.070Z][INFO] project:list-packages --> 200 (2109 ms)
+[2026-11-30T23:18:39.254Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-30T23:18:40.062Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-30T23:18:41.795Z][INFO] project:list-packages --> 200 (2541 ms)
+[2026-11-30T23:18:41.795Z][INFO] project:list-packages --> 200 (1733 ms)
+[2026-12-01T01:29:45.518Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-01T01:29:46.328Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-01T01:42:14.741Z][ERROR] Unexpected error fetching registry list config: Cannot connect to 'cdn.packages.unity.com' (error code: ECONNRESET). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+{
+  stack: "Error: Cannot connect to 'cdn.packages.unity.com' (error code: ECONNRESET). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.\n" +
+    '    at convertHttpRequestErrorToUpmError (/home/bokken/build/output/unity/upm/dist/temp/bundle/app.js:155:7607)\n' +
+    '    at runAxiosRequest (/home/bokken/build/output/unity/upm/dist/temp/bundle/app.js:155:10548)\n' +
+    '    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)\n' +
+    '    at async Object.getJsonAndEtag (/home/bokken/build/output/unity/upm/dist/temp/bundle/app.js:156:107)\n' +
+    '    at async Object.fetchNonCompliantRegistries (/home/bokken/build/output/unity/upm/dist/temp/bundle/app.js:156:3824)\n' +
+    '    at async /home/bokken/build/output/unity/upm/dist/temp/bundle/app.js:156:4975'
+}
+[2026-12-01T01:42:15.463Z][INFO] project:list-packages --> 200 (749945 ms)
+[2026-12-01T01:42:15.465Z][INFO] project:list-packages --> 200 (749137 ms)
+[2026-12-01T03:39:57.045Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-01T03:39:57.984Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-01T03:40:04.602Z][INFO] project:list-packages --> 200 (6619 ms)
+[2026-12-01T03:40:04.603Z][INFO] project:list-packages --> 200 (7559 ms)
+[2026-12-01T05:41:23.597Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-01T05:41:24.446Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-01T05:41:26.107Z][INFO] project:list-packages --> 200 (2509 ms)
+[2026-12-01T05:41:26.107Z][INFO] project:list-packages --> 200 (1661 ms)
+[2026-12-01T07:48:02.256Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-01T07:48:02.542Z][INFO] Downloading package [com.unity.package-manager.metadata-6000.6@0.0.108] from registry 'https://packages.unity.com'
+[2026-12-01T07:48:02.961Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-01T07:48:03.622Z][INFO] Finished downloading package [com.unity.package-manager.metadata-6000.6@0.0.108] from registry 'https://packages.unity.com' (size: 11.5 kB, time: 1s)
+[2026-12-01T09:43:13.768Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ECONNRESET). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-01T09:43:15.188Z][INFO] project:list-packages --> 200 (6912227 ms)
+[2026-12-01T09:43:15.190Z][INFO] project:list-packages --> 200 (6912934 ms)
+[2026-12-01T09:58:24.176Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-01T09:58:25.095Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-01T09:58:26.664Z][INFO] project:list-packages --> 200 (2487 ms)
+[2026-12-01T09:58:26.664Z][INFO] project:list-packages --> 200 (1569 ms)
+[2026-12-01T12:02:51.220Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-01T12:02:52.216Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-01T12:02:54.031Z][INFO] project:list-packages --> 200 (1815 ms)
+[2026-12-01T12:02:54.032Z][INFO] project:list-packages --> 200 (2813 ms)
+[2026-12-01T12:59:45.121Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-01T12:59:45.321Z][INFO] project:list-packages --> 200 (203 ms)
+[2026-12-01T12:59:45.763Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-01T12:59:45.895Z][INFO] project:list-packages --> 200 (132 ms)
+[2026-12-01T12:59:45.974Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-12-01T12:59:45.978Z][INFO] config:project:get-registries --> 200 (4 ms)
+[2026-12-01T12:59:48.240Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.ai.assistant"
+}
+[2026-12-01T12:59:48.762Z][INFO] packages:get-packageinfo --> 200 (522 ms)
+[2026-12-01T12:59:49.536Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-01T12:59:49.954Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-01T12:59:51.713Z][INFO] project:list-packages --> 200 (2177 ms)
+[2026-12-01T12:59:51.714Z][INFO] project:list-packages --> 200 (1760 ms)
+[2026-12-01T14:18:23.388Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-01T14:18:24.151Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-01T14:18:26.068Z][INFO] project:list-packages --> 200 (2682 ms)
+[2026-12-01T14:18:26.068Z][INFO] project:list-packages --> 200 (1917 ms)
+[2026-12-01T16:23:33.847Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-01T16:23:34.722Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-01T16:23:36.297Z][INFO] project:list-packages --> 200 (2451 ms)
+[2026-12-01T16:23:36.298Z][INFO] project:list-packages --> 200 (1576 ms)
+[2026-12-01T18:25:59.256Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-01T18:25:59.554Z][INFO] Downloading package [com.unity.package-manager.metadata-6000.6@0.0.109] from registry 'https://packages.unity.com'
+[2026-12-01T18:26:00.160Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-01T18:26:00.714Z][INFO] Finished downloading package [com.unity.package-manager.metadata-6000.6@0.0.109] from registry 'https://packages.unity.com' (size: 11.5 kB, time: 1.1s)
+[2026-12-01T18:42:22.618Z][INFO] project:list-packages --> 200 (983362 ms)
+[2026-12-01T18:42:22.619Z][INFO] project:list-packages --> 200 (982459 ms)
+[2026-12-01T20:33:39.930Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-01T20:33:40.743Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-01T20:33:42.901Z][INFO] project:list-packages --> 200 (2158 ms)
+[2026-12-01T20:33:42.902Z][INFO] project:list-packages --> 200 (2972 ms)
+[2026-12-01T22:36:23.631Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-01T22:36:24.515Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-01T22:36:26.210Z][INFO] project:list-packages --> 200 (1695 ms)
+[2026-12-01T22:36:26.210Z][INFO] project:list-packages --> 200 (2579 ms)
+[2026-12-02T00:37:27.372Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-02T00:37:28.092Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-02T00:37:30.022Z][INFO] project:list-packages --> 200 (1930 ms)
+[2026-12-02T00:37:30.023Z][INFO] project:list-packages --> 200 (2663 ms)
+[2026-12-02T02:40:50.170Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-02T02:40:51.026Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-02T02:40:52.780Z][INFO] project:list-packages --> 200 (2611 ms)
+[2026-12-02T02:40:52.781Z][INFO] project:list-packages --> 200 (1755 ms)
+[2026-12-02T04:57:17.035Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-02T04:57:17.635Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-02T04:57:19.837Z][INFO] project:list-packages --> 200 (2802 ms)
+[2026-12-02T04:57:19.838Z][INFO] project:list-packages --> 200 (2203 ms)
+[2026-12-02T07:01:11.187Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-02T07:01:11.734Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-02T07:01:13.631Z][INFO] project:list-packages --> 200 (1897 ms)
+[2026-12-02T07:01:13.632Z][INFO] project:list-packages --> 200 (2445 ms)
+[2026-12-02T09:12:01.064Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-02T09:12:01.769Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-02T09:12:03.696Z][INFO] project:list-packages --> 200 (1927 ms)
+[2026-12-02T09:12:03.696Z][INFO] project:list-packages --> 200 (2632 ms)
+[2026-12-02T11:14:01.016Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-02T11:14:01.791Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-02T11:14:03.511Z][INFO] project:list-packages --> 200 (1720 ms)
+[2026-12-02T11:14:03.512Z][INFO] project:list-packages --> 200 (2496 ms)
+[2026-12-02T13:26:48.716Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-02T13:26:49.323Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-02T13:26:51.370Z][INFO] project:list-packages --> 200 (2655 ms)
+[2026-12-02T13:26:51.371Z][INFO] project:list-packages --> 200 (2048 ms)
+[2026-12-02T15:31:38.782Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-02T15:31:39.689Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-02T15:31:41.231Z][INFO] project:list-packages --> 200 (2450 ms)
+[2026-12-02T15:31:41.232Z][INFO] project:list-packages --> 200 (1543 ms)
+[2026-12-02T17:44:42.865Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-02T17:44:43.671Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-02T17:44:45.654Z][INFO] project:list-packages --> 200 (1983 ms)
+[2026-12-02T17:44:45.655Z][INFO] project:list-packages --> 200 (2790 ms)
+[2026-12-02T20:00:02.654Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-02T20:00:03.235Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-02T20:00:05.106Z][INFO] project:list-packages --> 200 (1871 ms)
+[2026-12-02T20:00:05.107Z][INFO] project:list-packages --> 200 (2453 ms)
+[2026-12-02T22:09:05.070Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-02T22:09:05.652Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-02T22:24:17.356Z][ERROR] Unexpected error fetching registry list config: Cannot connect to 'cdn.packages.unity.com' (error code: ECONNRESET). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+{
+  stack: "Error: Cannot connect to 'cdn.packages.unity.com' (error code: ECONNRESET). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.\n" +
+    '    at convertHttpRequestErrorToUpmError (/home/bokken/build/output/unity/upm/dist/temp/bundle/app.js:155:7607)\n' +
+    '    at runAxiosRequest (/home/bokken/build/output/unity/upm/dist/temp/bundle/app.js:155:10548)\n' +
+    '    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)\n' +
+    '    at async Object.getJsonAndEtag (/home/bokken/build/output/unity/upm/dist/temp/bundle/app.js:156:107)\n' +
+    '    at async Object.fetchNonCompliantRegistries (/home/bokken/build/output/unity/upm/dist/temp/bundle/app.js:156:3824)\n' +
+    '    at async /home/bokken/build/output/unity/upm/dist/temp/bundle/app.js:156:4975'
+}
+[2026-12-02T22:24:18.065Z][INFO] project:list-packages --> 200 (912995 ms)
+[2026-12-02T22:24:18.066Z][INFO] project:list-packages --> 200 (912414 ms)
+[2026-12-03T00:19:55.129Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-03T00:19:55.156Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T00:19:55.178Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T00:19:55.178Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T00:19:55.178Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T00:19:55.178Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T00:19:55.179Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T00:19:55.179Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T00:19:55.179Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T00:19:55.179Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T00:19:55.184Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T00:19:55.185Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T00:19:55.185Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T00:19:55.186Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T00:19:55.186Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T00:19:55.186Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T00:19:55.186Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T00:19:55.198Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T00:19:55.199Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T00:19:55.202Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T00:19:55.202Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T00:19:55.207Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T00:19:55.207Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T00:19:55.210Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T00:19:55.210Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T00:19:55.214Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T00:19:55.215Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T00:19:55.217Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T00:19:55.217Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T00:19:55.221Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T00:19:55.223Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T00:19:55.226Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T00:19:55.227Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T00:19:55.230Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T00:19:55.232Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T00:19:55.234Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T00:19:55.236Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T00:19:55.238Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T00:19:55.240Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T00:19:55.242Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T00:19:55.243Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T00:19:55.245Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T00:19:55.246Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T00:19:55.249Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T00:19:55.250Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T00:19:55.252Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T00:19:55.253Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T00:19:55.277Z][ERROR] Unexpected error fetching registry list config: Cannot connect to 'cdn.packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+{
+  stack: "Error: Cannot connect to 'cdn.packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.\n" +
+    '    at convertHttpRequestErrorToUpmError (/home/bokken/build/output/unity/upm/dist/temp/bundle/app.js:155:7607)\n' +
+    '    at runAxiosRequest (/home/bokken/build/output/unity/upm/dist/temp/bundle/app.js:155:10548)\n' +
+    '    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)\n' +
+    '    at async Object.getJsonAndEtag (/home/bokken/build/output/unity/upm/dist/temp/bundle/app.js:156:107)\n' +
+    '    at async Object.fetchNonCompliantRegistries (/home/bokken/build/output/unity/upm/dist/temp/bundle/app.js:156:3824)\n' +
+    '    at async /home/bokken/build/output/unity/upm/dist/temp/bundle/app.js:156:4975'
+}
+[2026-12-03T00:19:55.302Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T00:19:55.308Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T00:19:55.319Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T00:19:55.320Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T00:19:55.321Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T00:19:55.323Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T00:19:55.324Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T00:19:55.325Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T00:19:55.326Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T00:19:55.326Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T00:19:55.328Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T00:19:55.328Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T00:19:55.334Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T00:19:55.335Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T00:19:55.335Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T00:19:55.336Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T00:19:55.337Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T00:19:55.338Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T00:19:55.340Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T00:19:55.341Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T00:19:55.342Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T00:19:55.343Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T00:19:55.347Z][INFO] project:list-packages --> 200 (218 ms)
+[2026-12-03T05:46:47.821Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-03T05:46:51.752Z][INFO] project:list-packages --> 200 (3934 ms)
+[2026-12-03T07:55:52.993Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-03T07:55:53.063Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T07:55:53.090Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T07:55:53.090Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T07:55:53.092Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T07:55:53.092Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T07:55:53.092Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T07:55:53.092Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T07:55:53.095Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T07:55:53.097Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T07:55:53.097Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T07:55:53.097Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T07:55:53.098Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T07:55:53.098Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T07:55:53.098Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T07:55:53.099Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T07:55:53.099Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T07:55:53.111Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T07:55:53.111Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T07:55:53.113Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T07:55:53.115Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T07:55:53.116Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T07:55:53.119Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T07:55:53.120Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T07:55:53.123Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T07:55:53.127Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T07:55:53.128Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T07:55:53.128Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T07:55:53.129Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T07:55:53.134Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T07:55:53.136Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T07:55:53.138Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T07:55:53.140Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T07:55:53.143Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T07:55:53.144Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T07:55:53.147Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T07:55:53.148Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T07:55:53.150Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T07:55:53.152Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T07:55:53.154Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T07:55:53.156Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T07:55:53.158Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T07:55:53.159Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T07:55:53.162Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T07:55:53.163Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T07:55:53.165Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T07:55:53.167Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T07:55:53.224Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T07:55:53.230Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T07:55:53.242Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T07:55:53.244Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T07:55:53.244Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T07:55:53.245Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T07:55:53.246Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T07:55:53.247Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T07:55:53.248Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T07:55:53.248Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T07:55:53.251Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T07:55:53.251Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T07:55:53.257Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T07:55:53.258Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T07:55:53.258Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T07:55:53.259Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T07:55:53.259Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T07:55:53.259Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T07:55:53.261Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T07:55:53.262Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T07:55:53.262Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T07:55:53.263Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T07:55:53.268Z][INFO] project:list-packages --> 200 (276 ms)
+[2026-12-03T11:21:10.605Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-03T11:21:11.256Z][INFO] Downloading package [com.unity.package-manager.metadata-6000.6@0.0.110] from registry 'https://packages.unity.com'
+[2026-12-03T11:21:12.460Z][INFO] Finished downloading package [com.unity.package-manager.metadata-6000.6@0.0.110] from registry 'https://packages.unity.com' (size: 11.5 kB, time: 1.2s)
+[2026-12-03T11:21:16.318Z][INFO] project:list-packages --> 200 (5713 ms)
+[2026-12-03T13:27:43.453Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-03T13:27:43.482Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T13:27:43.499Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T13:27:43.499Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T13:27:43.499Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T13:27:43.499Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T13:27:43.500Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T13:27:43.502Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T13:27:43.507Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T13:27:43.508Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T13:27:43.508Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T13:27:43.508Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T13:27:43.509Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T13:27:43.509Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T13:27:43.509Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T13:27:43.509Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T13:27:43.509Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T13:27:43.524Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T13:27:43.524Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T13:27:43.525Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T13:27:43.526Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T13:27:43.528Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T13:27:43.531Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T13:27:43.533Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T13:27:43.533Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T13:27:43.537Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T13:27:43.538Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T13:27:43.539Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T13:27:43.539Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T13:27:43.544Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T13:27:43.546Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T13:27:43.548Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T13:27:43.550Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T13:27:43.553Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T13:27:43.554Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T13:27:43.557Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T13:27:43.559Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T13:27:43.561Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T13:27:43.562Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T13:27:43.565Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T13:27:43.567Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T13:27:43.569Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T13:27:43.570Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T13:27:43.573Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T13:27:43.574Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T13:27:43.576Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T13:27:43.577Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T13:27:43.631Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T13:27:43.636Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T13:27:43.647Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T13:27:43.648Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T13:27:43.649Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T13:27:43.651Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T13:27:43.651Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T13:27:43.654Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T13:27:43.655Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T13:27:43.655Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T13:27:43.656Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T13:27:43.657Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T13:27:43.660Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T13:27:43.661Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T13:27:43.664Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T13:27:43.664Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T13:27:43.664Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T13:27:43.665Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T13:27:43.665Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T13:27:43.666Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T13:27:43.666Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T13:27:43.667Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-03T13:27:43.672Z][INFO] project:list-packages --> 200 (219 ms)
+[2026-12-06T11:02:38.917Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-06T11:02:39.759Z][INFO] Downloading package [com.unity.package-manager.metadata-6000.6@0.0.112] from registry 'https://packages.unity.com'
+[2026-12-06T11:02:41.303Z][INFO] Finished downloading package [com.unity.package-manager.metadata-6000.6@0.0.112] from registry 'https://packages.unity.com' (size: 11.5 kB, time: 1.5s)
+[2026-12-06T11:02:44.634Z][INFO] project:list-packages --> 200 (5720 ms)
+[2026-12-06T13:04:55.515Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-06T13:04:56.015Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-06T13:04:59.016Z][INFO] project:list-packages --> 200 (3503 ms)
+[2026-12-06T13:04:59.017Z][INFO] project:list-packages --> 200 (3002 ms)
+[2026-12-06T15:08:16.934Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-06T15:08:17.279Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-06T15:08:20.362Z][INFO] project:list-packages --> 200 (3428 ms)
+[2026-12-06T15:08:20.363Z][INFO] project:list-packages --> 200 (3084 ms)
+[2026-12-06T17:09:48.022Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-06T17:09:48.486Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-06T17:09:51.012Z][INFO] project:list-packages --> 200 (2526 ms)
+[2026-12-06T17:09:51.013Z][INFO] project:list-packages --> 200 (2991 ms)
+[2026-12-06T19:12:14.726Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-06T19:12:15.141Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-06T19:12:19.013Z][INFO] project:list-packages --> 200 (4287 ms)
+[2026-12-06T19:12:19.014Z][INFO] project:list-packages --> 200 (3873 ms)
+[2026-12-06T21:20:33.087Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-06T21:20:33.496Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-06T21:20:35.523Z][INFO] project:list-packages --> 200 (2436 ms)
+[2026-12-06T21:20:35.524Z][INFO] project:list-packages --> 200 (2028 ms)
+[2026-12-06T23:22:33.287Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-06T23:22:33.699Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-06T23:22:37.653Z][INFO] project:list-packages --> 200 (4366 ms)
+[2026-12-06T23:22:37.654Z][INFO] project:list-packages --> 200 (3955 ms)
+[2026-12-07T01:24:34.162Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-07T01:24:34.574Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-07T01:24:36.641Z][INFO] project:list-packages --> 200 (2067 ms)
+[2026-12-07T01:24:36.641Z][INFO] project:list-packages --> 200 (2479 ms)
+[2026-12-07T03:26:35.193Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-07T03:26:35.609Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-07T03:26:38.119Z][INFO] project:list-packages --> 200 (2926 ms)
+[2026-12-07T03:26:38.120Z][INFO] project:list-packages --> 200 (2511 ms)
+[2026-12-07T05:26:12.207Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-07T05:26:12.609Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-07T05:26:15.774Z][INFO] project:list-packages --> 200 (3165 ms)
+[2026-12-07T05:26:15.775Z][INFO] project:list-packages --> 200 (3568 ms)
+[2026-12-07T07:30:34.036Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-07T07:30:34.437Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-07T07:30:36.733Z][INFO] project:list-packages --> 200 (2296 ms)
+[2026-12-07T07:30:36.734Z][INFO] project:list-packages --> 200 (2698 ms)
+[2026-12-07T09:29:57.306Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-07T09:29:57.719Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-07T09:29:59.756Z][INFO] project:list-packages --> 200 (2450 ms)
+[2026-12-07T09:29:59.756Z][INFO] project:list-packages --> 200 (2037 ms)
+[2026-12-07T11:29:18.535Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-07T11:29:18.953Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-07T11:36:05.046Z][INFO] project:list-packages --> 200 (406512 ms)
+[2026-12-07T11:36:05.047Z][INFO] project:list-packages --> 200 (406094 ms)
+[2026-12-07T13:28:51.120Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-07T13:28:51.533Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-07T13:28:53.654Z][INFO] project:list-packages --> 200 (2534 ms)
+[2026-12-07T13:28:53.654Z][INFO] project:list-packages --> 200 (2121 ms)
+[2026-12-07T15:28:35.481Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-07T15:28:35.884Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-07T15:28:38.943Z][INFO] project:list-packages --> 200 (3462 ms)
+[2026-12-07T15:28:38.943Z][INFO] project:list-packages --> 200 (3059 ms)
+[2026-12-07T17:35:40.894Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-07T17:35:41.300Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-07T17:35:43.993Z][INFO] project:list-packages --> 200 (2693 ms)
+[2026-12-07T17:35:43.994Z][INFO] project:list-packages --> 200 (3100 ms)
+[2026-12-07T19:41:18.022Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-07T19:41:18.436Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-07T19:41:20.987Z][INFO] project:list-packages --> 200 (2965 ms)
+[2026-12-07T19:41:20.988Z][INFO] project:list-packages --> 200 (2552 ms)
+[2026-12-07T21:48:59.294Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-07T21:48:59.697Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-07T21:49:02.755Z][INFO] project:list-packages --> 200 (3058 ms)
+[2026-12-07T21:49:02.757Z][INFO] project:list-packages --> 200 (3464 ms)
+[2026-12-07T23:48:50.153Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-07T23:48:50.564Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-07T23:48:52.663Z][INFO] project:list-packages --> 200 (2099 ms)
+[2026-12-07T23:48:52.664Z][INFO] project:list-packages --> 200 (2510 ms)
+[2026-12-08T01:50:09.958Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-08T01:50:10.380Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-08T01:50:12.847Z][INFO] project:list-packages --> 200 (2889 ms)
+[2026-12-08T01:50:12.848Z][INFO] project:list-packages --> 200 (2469 ms)
+[2026-12-08T03:53:23.013Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-08T03:53:23.415Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-08T03:53:25.842Z][INFO] project:list-packages --> 200 (2427 ms)
+[2026-12-08T03:53:25.843Z][INFO] project:list-packages --> 200 (2830 ms)
+[2026-12-08T05:53:36.796Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-08T05:53:37.212Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-08T05:53:39.879Z][INFO] project:list-packages --> 200 (3083 ms)
+[2026-12-08T05:53:39.880Z][INFO] project:list-packages --> 200 (2668 ms)
+[2026-12-08T07:55:05.980Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-08T07:55:06.492Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-08T07:55:08.458Z][INFO] project:list-packages --> 200 (2479 ms)
+[2026-12-08T07:55:08.458Z][INFO] project:list-packages --> 200 (1966 ms)
+[2026-12-08T09:54:47.929Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-08T09:54:48.344Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-08T09:54:50.811Z][INFO] project:list-packages --> 200 (2882 ms)
+[2026-12-08T09:54:50.812Z][INFO] project:list-packages --> 200 (2468 ms)
+[2026-12-08T11:56:18.059Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-08T11:56:18.470Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-08T11:56:22.489Z][INFO] project:list-packages --> 200 (4019 ms)
+[2026-12-08T11:56:22.490Z][INFO] project:list-packages --> 200 (4431 ms)
+[2026-12-08T13:56:07.649Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-08T13:56:08.062Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-08T13:56:10.233Z][INFO] project:list-packages --> 200 (2585 ms)
+[2026-12-08T13:56:10.234Z][INFO] project:list-packages --> 200 (2172 ms)
+[2026-12-08T16:01:17.681Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-08T16:01:18.093Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-08T16:01:20.244Z][INFO] project:list-packages --> 200 (2563 ms)
+[2026-12-08T16:01:20.245Z][INFO] project:list-packages --> 200 (2152 ms)
+[2026-12-08T18:05:17.789Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-08T18:05:18.202Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-08T18:05:20.491Z][INFO] project:list-packages --> 200 (2289 ms)
+[2026-12-08T18:05:20.492Z][INFO] project:list-packages --> 200 (2703 ms)
+[2026-12-08T20:11:27.550Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-08T20:11:27.856Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-08T20:11:30.549Z][INFO] project:list-packages --> 200 (2692 ms)
+[2026-12-08T20:11:30.549Z][INFO] project:list-packages --> 200 (3000 ms)
+[2026-12-08T22:11:45.745Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-08T22:11:46.147Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-08T22:11:48.971Z][INFO] project:list-packages --> 200 (2824 ms)
+[2026-12-08T22:11:48.972Z][INFO] project:list-packages --> 200 (3227 ms)
+[2026-12-09T00:19:54.884Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-09T00:19:55.293Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-09T00:19:57.770Z][INFO] project:list-packages --> 200 (2885 ms)
+[2026-12-09T00:19:57.770Z][INFO] project:list-packages --> 200 (2477 ms)
+[2026-12-09T02:27:07.694Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-09T02:27:08.213Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-09T02:27:10.767Z][INFO] project:list-packages --> 200 (2554 ms)
+[2026-12-09T02:27:10.767Z][INFO] project:list-packages --> 200 (3073 ms)
+[2026-12-09T04:39:11.679Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-09T04:39:12.093Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-09T04:39:14.144Z][INFO] project:list-packages --> 200 (2466 ms)
+[2026-12-09T04:39:14.145Z][INFO] project:list-packages --> 200 (2052 ms)
+[2026-12-09T06:45:45.547Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-09T06:45:45.957Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-09T06:45:49.605Z][INFO] project:list-packages --> 200 (4058 ms)
+[2026-12-09T06:45:49.606Z][INFO] project:list-packages --> 200 (3649 ms)
+[2026-12-09T08:46:53.259Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-09T08:46:53.779Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-09T08:46:55.769Z][INFO] project:list-packages --> 200 (1990 ms)
+[2026-12-09T08:46:55.770Z][INFO] project:list-packages --> 200 (2511 ms)
+[2026-12-09T10:59:57.670Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-09T10:59:58.076Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-09T11:00:00.253Z][INFO] project:list-packages --> 200 (2583 ms)
+[2026-12-09T11:00:00.254Z][INFO] project:list-packages --> 200 (2178 ms)
+[2026-12-09T12:59:16.010Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-09T12:59:16.421Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-09T12:59:18.622Z][INFO] project:list-packages --> 200 (2612 ms)
+[2026-12-09T12:59:18.622Z][INFO] project:list-packages --> 200 (2201 ms)
+[2026-12-09T15:10:56.559Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-09T15:10:56.965Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-09T15:10:59.444Z][INFO] project:list-packages --> 200 (2479 ms)
+[2026-12-09T15:10:59.445Z][INFO] project:list-packages --> 200 (2886 ms)
+[2026-12-09T17:11:27.436Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-09T17:11:27.738Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-09T17:11:30.541Z][INFO] project:list-packages --> 200 (2803 ms)
+[2026-12-09T17:11:30.542Z][INFO] project:list-packages --> 200 (3107 ms)
+[2026-12-09T19:13:40.578Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-09T19:13:40.992Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-09T19:13:43.461Z][INFO] project:list-packages --> 200 (2882 ms)
+[2026-12-09T19:13:43.461Z][INFO] project:list-packages --> 200 (2469 ms)
+[2026-12-09T21:16:06.445Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-09T21:16:06.858Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-09T21:16:08.918Z][INFO] project:list-packages --> 200 (2061 ms)
+[2026-12-09T21:16:08.919Z][INFO] project:list-packages --> 200 (2474 ms)
+[2026-12-09T23:30:19.620Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-09T23:30:20.035Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-09T23:30:22.471Z][INFO] project:list-packages --> 200 (2851 ms)
+[2026-12-09T23:30:22.472Z][INFO] project:list-packages --> 200 (2437 ms)
+[2026-12-10T01:32:30.692Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-10T01:32:31.105Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-10T01:32:33.154Z][INFO] project:list-packages --> 200 (2049 ms)
+[2026-12-10T01:32:33.154Z][INFO] project:list-packages --> 200 (2462 ms)
+[2026-12-10T03:34:57.344Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-10T03:34:57.760Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-10T03:35:01.130Z][INFO] project:list-packages --> 200 (3370 ms)
+[2026-12-10T03:35:01.130Z][INFO] project:list-packages --> 200 (3786 ms)
+[2026-12-10T05:38:28.844Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-10T05:38:29.256Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-10T05:38:31.616Z][INFO] project:list-packages --> 200 (2772 ms)
+[2026-12-10T05:38:31.618Z][INFO] project:list-packages --> 200 (2362 ms)
+[2026-12-10T07:39:54.004Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-10T07:39:54.413Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-10T07:39:56.974Z][INFO] project:list-packages --> 200 (2561 ms)
+[2026-12-10T07:39:56.974Z][INFO] project:list-packages --> 200 (2970 ms)
+[2026-12-10T09:44:12.328Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-10T09:44:12.740Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-10T09:44:14.790Z][INFO] project:list-packages --> 200 (2462 ms)
+[2026-12-10T09:44:14.791Z][INFO] project:list-packages --> 200 (2051 ms)
+[2026-12-10T11:49:30.172Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-10T11:49:30.580Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-10T11:49:32.839Z][INFO] project:list-packages --> 200 (2259 ms)
+[2026-12-10T11:49:32.840Z][INFO] project:list-packages --> 200 (2668 ms)
+[2026-12-10T14:01:02.220Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-10T14:01:02.632Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-10T14:01:05.419Z][INFO] project:list-packages --> 200 (2787 ms)
+[2026-12-10T14:01:05.419Z][INFO] project:list-packages --> 200 (3199 ms)
+[2026-12-10T16:05:20.153Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-10T16:05:20.553Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-10T17:12:07.971Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ECONNRESET). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-10T17:12:09.587Z][INFO] project:list-packages --> 200 (4009034 ms)
+[2026-12-10T17:12:09.588Z][INFO] project:list-packages --> 200 (4009435 ms)
+[2026-12-10T18:19:33.371Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-10T18:19:33.785Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-10T20:32:06.253Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-10T20:32:06.668Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-10T21:01:14.719Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ECONNRESET). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-10T21:01:16.296Z][INFO] project:list-packages --> 200 (9702511 ms)
+[2026-12-10T21:01:16.297Z][INFO] project:list-packages --> 200 (1750044 ms)
+[2026-12-10T21:01:16.297Z][INFO] project:list-packages --> 200 (1749629 ms)
+[2026-12-10T21:01:16.298Z][INFO] project:list-packages --> 200 (9702927 ms)
+[2026-12-10T22:37:38.212Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-10T22:37:38.623Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-10T22:55:33.242Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ECONNRESET). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-10T22:55:36.018Z][INFO] project:list-packages --> 200 (1077806 ms)
+[2026-12-10T22:55:36.019Z][INFO] project:list-packages --> 200 (1077396 ms)
+[2026-12-11T00:40:53.203Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-11T00:40:53.525Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-11T02:47:17.060Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-11T02:47:17.480Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-11T03:17:35.377Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ECONNRESET). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-11T03:17:38.456Z][INFO] project:list-packages --> 200 (9404931 ms)
+[2026-12-11T03:17:38.457Z][INFO] project:list-packages --> 200 (1821397 ms)
+[2026-12-11T03:17:38.459Z][INFO] project:list-packages --> 200 (1820979 ms)
+[2026-12-11T03:17:38.460Z][INFO] project:list-packages --> 200 (9405257 ms)
+[2026-12-11T04:50:34.199Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-11T04:50:34.622Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-11T04:50:36.709Z][INFO] project:list-packages --> 200 (2087 ms)
+[2026-12-11T04:50:36.710Z][INFO] project:list-packages --> 200 (2511 ms)
+[2026-12-11T06:51:55.990Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-11T06:51:56.297Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-11T06:51:58.659Z][INFO] project:list-packages --> 200 (2669 ms)
+[2026-12-11T06:51:58.660Z][INFO] project:list-packages --> 200 (2363 ms)
+[2026-12-11T08:55:14.242Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-11T08:55:14.658Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-11T09:10:38.460Z][ERROR] Unexpected error fetching registry list config: Cannot connect to 'cdn.packages.unity.com' (error code: ECONNRESET). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+{
+  stack: "Error: Cannot connect to 'cdn.packages.unity.com' (error code: ECONNRESET). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.\n" +
+    '    at convertHttpRequestErrorToUpmError (/home/bokken/build/output/unity/upm/dist/temp/bundle/app.js:155:7607)\n' +
+    '    at runAxiosRequest (/home/bokken/build/output/unity/upm/dist/temp/bundle/app.js:155:10548)\n' +
+    '    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)\n' +
+    '    at async Object.getJsonAndEtag (/home/bokken/build/output/unity/upm/dist/temp/bundle/app.js:156:107)\n' +
+    '    at async Object.fetchNonCompliantRegistries (/home/bokken/build/output/unity/upm/dist/temp/bundle/app.js:156:3824)\n' +
+    '    at async /home/bokken/build/output/unity/upm/dist/temp/bundle/app.js:156:4975'
+}
+[2026-12-11T09:10:39.179Z][INFO] project:list-packages --> 200 (924937 ms)
+[2026-12-11T09:10:39.181Z][INFO] project:list-packages --> 200 (924523 ms)
+[2026-12-11T10:55:28.954Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-11T10:55:29.369Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-11T11:13:19.360Z][INFO] project:list-packages --> 200 (1070406 ms)
+[2026-12-11T11:13:19.390Z][INFO] project:list-packages --> 200 (1070021 ms)
+[2026-12-11T12:57:05.088Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-11T12:57:05.500Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-11T12:57:07.594Z][INFO] project:list-packages --> 200 (2507 ms)
+[2026-12-11T12:57:07.595Z][INFO] project:list-packages --> 200 (2095 ms)
+[2026-12-11T15:00:40.090Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-11T15:00:40.501Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-11T15:17:43.044Z][ERROR] Unexpected error fetching registry list config: Cannot connect to 'cdn.packages.unity.com' (error code: ECONNRESET). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+{
+  stack: "Error: Cannot connect to 'cdn.packages.unity.com' (error code: ECONNRESET). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.\n" +
+    '    at convertHttpRequestErrorToUpmError (/home/bokken/build/output/unity/upm/dist/temp/bundle/app.js:155:7607)\n' +
+    '    at runAxiosRequest (/home/bokken/build/output/unity/upm/dist/temp/bundle/app.js:155:10548)\n' +
+    '    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)\n' +
+    '    at async Object.getJsonAndEtag (/home/bokken/build/output/unity/upm/dist/temp/bundle/app.js:156:107)\n' +
+    '    at async Object.fetchNonCompliantRegistries (/home/bokken/build/output/unity/upm/dist/temp/bundle/app.js:156:3824)\n' +
+    '    at async /home/bokken/build/output/unity/upm/dist/temp/bundle/app.js:156:4975'
+}
+[2026-12-11T15:17:43.747Z][INFO] project:list-packages --> 200 (1023246 ms)
+[2026-12-11T15:17:43.749Z][INFO] project:list-packages --> 200 (1023659 ms)
+[2026-12-11T17:01:31.869Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-11T17:01:32.285Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-11T19:16:22.864Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-11T19:16:23.286Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-11T20:49:05.985Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ECONNRESET). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-11T20:49:07.606Z][INFO] project:list-packages --> 200 (5564742 ms)
+[2026-12-11T20:49:07.608Z][INFO] project:list-packages --> 200 (5564322 ms)
+[2026-12-11T20:49:07.609Z][INFO] project:list-packages --> 200 (13655741 ms)
+[2026-12-11T20:49:07.610Z][INFO] project:list-packages --> 200 (13655326 ms)
+[2026-12-11T21:17:40.020Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-11T21:17:40.430Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-11T21:33:43.991Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ECONNRESET). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-11T21:33:45.031Z][INFO] project:list-packages --> 200 (965012 ms)
+[2026-12-11T21:33:45.033Z][INFO] project:list-packages --> 200 (964603 ms)
+[2026-12-11T23:17:48.937Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-11T23:17:49.351Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-12T01:21:52.970Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-12T01:21:53.378Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-12T01:54:41.399Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ECONNRESET). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-12T03:23:25.959Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-12T03:23:26.278Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-12T04:07:08.287Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ECONNRESET). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-12T04:40:51.873Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ECONNRESET). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-12T04:40:51.882Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ECONNRESET). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-12T04:40:51.884Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ECONNRESET). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-12T04:40:51.888Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ECONNRESET). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-12T04:40:51.889Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ECONNRESET). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-12T04:40:51.892Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ECONNRESET). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-12T04:40:51.895Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ECONNRESET). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-12T04:40:51.896Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ECONNRESET). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-12T04:40:51.909Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ECONNRESET). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-12T04:40:51.923Z][INFO] project:list-packages --> 200 (19382986 ms)
+[2026-12-12T04:40:51.923Z][INFO] project:list-packages --> 200 (19382572 ms)
+[2026-12-12T05:23:23.856Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-12T05:23:24.163Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-12T07:10:06.076Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ECONNRESET). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-12T07:10:06.098Z][INFO] project:list-packages --> 200 (20893128 ms)
+[2026-12-12T07:10:06.099Z][INFO] project:list-packages --> 200 (20892721 ms)
+[2026-12-12T07:26:13.855Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-12T07:26:14.267Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-12T09:27:49.082Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-12T09:27:49.387Z][INFO] Downloading package [com.unity.package-manager.metadata-6000.6@0.0.113] from registry 'https://packages.unity.com'
+[2026-12-12T09:27:49.498Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-12T09:27:50.137Z][INFO] Finished downloading package [com.unity.package-manager.metadata-6000.6@0.0.113] from registry 'https://packages.unity.com' (size: 11.4 kB, time: 749ms)
+[2026-12-12T10:12:32.543Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ECONNRESET). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-12T10:12:35.475Z][INFO] project:list-packages --> 200 (24549517 ms)
+[2026-12-12T10:12:35.476Z][INFO] project:list-packages --> 200 (17351620 ms)
+[2026-12-12T10:12:35.478Z][INFO] project:list-packages --> 200 (24549200 ms)
+[2026-12-12T10:12:35.479Z][INFO] project:list-packages --> 200 (9981624 ms)
+[2026-12-12T10:12:35.480Z][INFO] project:list-packages --> 200 (2685982 ms)
+[2026-12-12T10:12:35.481Z][INFO] project:list-packages --> 200 (9981215 ms)
+[2026-12-12T10:12:35.483Z][INFO] project:list-packages --> 200 (17351319 ms)
+[2026-12-12T10:12:35.484Z][INFO] project:list-packages --> 200 (2686402 ms)
+[2026-12-12T11:29:14.860Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-12T11:29:15.275Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-12T11:29:17.318Z][INFO] project:list-packages --> 200 (2043 ms)
+[2026-12-12T11:29:17.319Z][INFO] project:list-packages --> 200 (2459 ms)
+[2026-12-12T13:32:07.650Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-12T13:32:08.052Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-12T13:32:10.354Z][INFO] project:list-packages --> 200 (2302 ms)
+[2026-12-12T13:32:10.354Z][INFO] project:list-packages --> 200 (2704 ms)
+[2026-12-12T15:35:28.833Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-12T15:35:29.237Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-12T15:50:45.985Z][INFO] project:list-packages --> 200 (917152 ms)
+[2026-12-12T15:50:45.987Z][INFO] project:list-packages --> 200 (916751 ms)
+[2026-12-12T17:39:20.831Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-12T17:39:21.244Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-12T17:40:55.730Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ECONNRESET). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-12T17:40:56.708Z][INFO] project:list-packages --> 200 (95878 ms)
+[2026-12-12T17:40:56.710Z][INFO] project:list-packages --> 200 (95466 ms)
+[2026-12-12T19:52:40.715Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-12T19:52:41.122Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-12T19:52:43.309Z][INFO] project:list-packages --> 200 (2595 ms)
+[2026-12-12T19:52:43.310Z][INFO] project:list-packages --> 200 (2188 ms)
+[2026-12-12T22:07:44.846Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-12T22:07:45.256Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-13T00:21:03.531Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-13T00:21:03.934Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-13T01:04:02.283Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ECONNRESET). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-13T01:04:03.595Z][INFO] project:list-packages --> 200 (2579661 ms)
+[2026-12-13T01:04:03.597Z][INFO] project:list-packages --> 200 (10578341 ms)
+[2026-12-13T01:04:03.598Z][INFO] project:list-packages --> 200 (2580067 ms)
+[2026-12-13T01:04:03.599Z][INFO] project:list-packages --> 200 (10578753 ms)
+[2026-12-13T02:22:29.844Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-13T02:22:30.248Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-13T02:39:39.241Z][INFO] project:list-packages --> 200 (1029398 ms)
+[2026-12-13T02:39:39.243Z][INFO] project:list-packages --> 200 (1028995 ms)
+[2026-12-13T04:23:52.568Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-13T04:23:52.982Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-13T04:23:55.113Z][INFO] project:list-packages --> 200 (2545 ms)
+[2026-12-13T04:23:55.114Z][INFO] project:list-packages --> 200 (2132 ms)
+[2026-12-13T06:24:41.434Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-13T06:24:41.838Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-13T06:39:45.681Z][ERROR] Unexpected error fetching registry list config: Cannot connect to 'cdn.packages.unity.com' (error code: ECONNRESET). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+{
+  stack: "Error: Cannot connect to 'cdn.packages.unity.com' (error code: ECONNRESET). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.\n" +
+    '    at convertHttpRequestErrorToUpmError (/home/bokken/build/output/unity/upm/dist/temp/bundle/app.js:155:7607)\n' +
+    '    at runAxiosRequest (/home/bokken/build/output/unity/upm/dist/temp/bundle/app.js:155:10548)\n' +
+    '    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)\n' +
+    '    at async Object.getJsonAndEtag (/home/bokken/build/output/unity/upm/dist/temp/bundle/app.js:156:107)\n' +
+    '    at async Object.fetchNonCompliantRegistries (/home/bokken/build/output/unity/upm/dist/temp/bundle/app.js:156:3824)\n' +
+    '    at async /home/bokken/build/output/unity/upm/dist/temp/bundle/app.js:156:4975'
+}
+[2026-12-13T06:39:46.466Z][INFO] project:list-packages --> 200 (905032 ms)
+[2026-12-13T06:39:46.468Z][INFO] project:list-packages --> 200 (904630 ms)
+[2026-12-13T08:26:45.417Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-13T08:26:45.832Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-13T08:44:25.515Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ECONNRESET). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-13T08:44:27.051Z][INFO] project:list-packages --> 200 (1061219 ms)
+[2026-12-13T08:44:27.052Z][INFO] project:list-packages --> 200 (1061635 ms)
+[2026-12-13T10:28:54.367Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-13T10:28:54.790Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-13T10:28:56.925Z][INFO] project:list-packages --> 200 (2558 ms)
+[2026-12-13T10:28:56.926Z][INFO] project:list-packages --> 200 (2136 ms)
+[2026-12-13T12:31:00.383Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-13T12:31:00.794Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-13T12:31:02.931Z][INFO] project:list-packages --> 200 (2137 ms)
+[2026-12-13T12:31:02.931Z][INFO] project:list-packages --> 200 (2548 ms)
+[2026-12-13T14:34:08.434Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-13T14:34:08.846Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-13T14:50:39.720Z][INFO] project:list-packages --> 200 (990874 ms)
+[2026-12-13T14:50:39.721Z][INFO] project:list-packages --> 200 (991287 ms)
+[2026-12-13T16:34:36.500Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-13T16:34:36.915Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-13T16:34:38.939Z][INFO] project:list-packages --> 200 (2439 ms)
+[2026-12-13T16:34:38.939Z][INFO] project:list-packages --> 200 (2024 ms)
+[2026-12-13T18:39:23.339Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-13T18:39:23.752Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-13T18:39:37.203Z][INFO] project:list-packages --> 200 (13865 ms)
+[2026-12-13T18:39:37.204Z][INFO] project:list-packages --> 200 (13452 ms)
+[2026-12-13T20:51:05.240Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-13T20:51:05.656Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-13T21:01:01.901Z][INFO] project:list-packages --> 200 (596245 ms)
+[2026-12-13T21:01:01.903Z][INFO] project:list-packages --> 200 (596663 ms)
+[2026-12-13T23:00:00.207Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-13T23:00:00.619Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-13T23:00:02.836Z][INFO] project:list-packages --> 200 (2630 ms)
+[2026-12-13T23:00:02.837Z][INFO] project:list-packages --> 200 (2218 ms)
+[2026-12-14T01:04:04.236Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-14T01:04:04.542Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-14T01:04:07.152Z][INFO] project:list-packages --> 200 (2916 ms)
+[2026-12-14T01:04:07.153Z][INFO] project:list-packages --> 200 (2611 ms)
+[2026-12-14T03:06:05.334Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-14T03:06:05.751Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-14T03:06:08.397Z][INFO] project:list-packages --> 200 (3063 ms)
+[2026-12-14T03:06:08.398Z][INFO] project:list-packages --> 200 (2647 ms)
+[2026-12-14T05:08:05.338Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-14T05:08:05.753Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-14T05:08:07.826Z][INFO] project:list-packages --> 200 (2073 ms)
+[2026-12-14T05:08:07.827Z][INFO] project:list-packages --> 200 (2489 ms)
+[2026-12-14T07:10:05.371Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-14T07:10:05.784Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-14T07:10:08.356Z][INFO] project:list-packages --> 200 (2985 ms)
+[2026-12-14T07:10:08.357Z][INFO] project:list-packages --> 200 (2573 ms)
+[2026-12-14T09:12:05.316Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-14T09:12:05.730Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-14T09:12:07.965Z][INFO] project:list-packages --> 200 (2649 ms)
+[2026-12-14T09:12:07.966Z][INFO] project:list-packages --> 200 (2236 ms)
+[2026-12-14T11:11:25.046Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-14T11:11:25.438Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-14T11:11:38.625Z][INFO] project:list-packages --> 200 (13581 ms)
+[2026-12-14T11:11:38.626Z][INFO] project:list-packages --> 200 (13188 ms)
