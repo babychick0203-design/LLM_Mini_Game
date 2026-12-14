@@ -1,4 +1,4 @@
-# LLM_Mini_Game
+# LLM_MiniGame
 
 # 🐤 LLM을 활용한 2D 미니게임 자동 생성 시스템 개발
 
